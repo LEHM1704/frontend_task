@@ -26,9 +26,13 @@
     "@capacitor/haptics": "7.0.2",
     "@capacitor/keyboard": "7.0.3",
     "@capacitor/status-bar": "7.0.3",
+    "@fortawesome/pro-regular-svg-icons": "^7.1.0",
     "@ionic/angular": "^8.0.0",
+    "autoprefixer": "^10.4.22",
     "ionicons": "^7.0.0",
+    "postcss": "^8.5.6",
     "rxjs": "~7.8.0",
+    "tailwindcss": "^3.3.3",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
   },
